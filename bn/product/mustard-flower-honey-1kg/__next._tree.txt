@@ -1,0 +1,8 @@
+:HL["/saafi-food-bd-demo/_next/static/chunks/2c4c76627nhe1.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Noto+Serif+Bengali:wght@600;700&display=swap","style"]
+:HL["/images/honey-mustard.webp","image",{"fetchPriority":"high"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"mustard-flower-honey-1kg","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"product","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":[]},"h":32,"c":"$Q2"}]]
+0:{"b":"Vxlj22nqTeFLooYQWJnkf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
