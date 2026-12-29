@@ -1,0 +1,26 @@
+3:"$Sreact.fragment"
+4:"/saafi-food-bd-demo/_next/static/chunks/1b-5g0fpq3hv4.js"
+5:"/saafi-food-bd-demo/_next/static/chunks/0h221vvndtclp.js"
+6:I[39756,["$4","$5"],"default"]
+7:I[37457,["$4","$5"],"default"]
+c:I[97367,["$4","$5"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$4","$5"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$4","$5"],"$12"]
+14:I[27201,["$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"page content-page","children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"content-card","children":[["$","h1",null,{"className":"page-title","children":"শর্তাবলি"}],["$","p",null,{"className":"updated","children":["সর্বশেষ হালনাগাদ",": ","২৯ ডিসেম্বর ২০২৬"]}],["$","div",null,{"className":"content-body","children":[["$","section","0",{"className":"content-block","children":[["$","h2",null,{"children":"অর্ডার ও নিশ্চিতকরণ"}],["$","p",null,{"children":"ওয়েবসাইট থেকে অর্ডার করলে সেটি “অপেক্ষমাণ” অবস্থায় জমা হয়। আমাদের প্রতিনিধি ফোনে নিশ্চিত করার পর অর্ডারটি “নিশ্চিত” হয়। স্টক শেষ হলে বা দাম ভুল থাকলে আমরা অর্ডার বাতিলের কথা জানাতে পারি।"}]]}],["$","section","1",{"className":"content-block","children":[["$","h2",null,{"children":"দাম ও পেমেন্ট"}],["$","p",null,{"children":"ওয়েবসাইটে দেখানো দাম বাংলাদেশি টাকায়, ডেলিভারি খরচ আলাদা (ঢাকার ভেতরে ও বাইরে আলাদা)। এই মুহূর্তে পেমেন্টের একমাত্র উপায় ক্যাশ অন ডেলিভারি—প্রোডাক্ট হাতে পেয়ে টাকা দেবেন। চেকআউট পেজে বিকাশের অপশন দেখা গেলে সেটি ব্যবহার করা যাবে; না থাকলে শুধু ক্যাশ অন ডেলিভারিই প্রযোজ্য।"}]]}],["$","section","2",{"className":"content-block","children":[["$","h2",null,{"children":"ডেলিভারি"}],["$","p",null,{"children":"ঢাকার ভেতরে সাধারণত ১–২ কার্যদিবস এবং ঢাকার বাইরে ২–৪ কার্যদিবস লাগে। কুরিয়ার বা আবহাওয়ার কারণে দেরি হলে আমরা আপনাকে জানানোর চেষ্টা করি।"}]]}],["$","section","3",{"className":"content-block","children":[["$","h2",null,{"children":"প্রোডাক্টের ছবি ও বিবরণ"}],["$","p",null,{"children":"প্রোডাক্টের ছবি যত্ন করে দেখানো হয়, তবে প্যাকেজিং বা প্রাকৃতিক কারণে রঙে সামান্য পার্থক্য হতে পারে। খাবারের স্বাদ নিয়ে প্রতিটি মানুষের মত আলাদা।"}]]}]]}]]}]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$a"}}]]
+2:[["children",{"s":"terms","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":[]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#14110b"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"শর্তাবলি | Saafi Food BD"}],["$","meta","1",{"name":"description","content":"Saafi Food BD — খাঁটি মধু, ঘানি ভাঙা তেল, গাওয়া ঘি, খেজুর, মশলা ও আচার। সারা বাংলাদেশে হোম ডেলিভারি। Pure honey, ghee, oil, dates and spices delivered across Bangladesh."}],["$","link","2",{"rel":"alternate","hrefLang":"bn","href":"http://127.0.0.1:3200/terms/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"http://127.0.0.1:3200/en/terms/"}],["$","meta","4",{"property":"og:title","content":"শর্তাবলি | Saafi Food BD"}],["$","meta","5",{"property":"og:description","content":"Saafi Food BD — খাঁটি মধু, ঘানি ভাঙা তেল, গাওয়া ঘি, খেজুর, মশলা ও আচার। সারা বাংলাদেশে হোম ডেলিভারি। Pure honey, ghee, oil, dates and spices delivered across Bangladesh."}],["$","meta","6",{"property":"og:site_name","content":"Saafi Food BD"}],["$","meta","7",{"property":"og:image","content":"http://127.0.0.1:3200/logo.png"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"শর্তাবলি | Saafi Food BD"}],["$","meta","11",{"name":"twitter:description","content":"Saafi Food BD — খাঁটি মধু, ঘানি ভাঙা তেল, গাওয়া ঘি, খেজুর, মশলা ও আচার। সারা বাংলাদেশে হোম ডেলিভারি। Pure honey, ghee, oil, dates and spices delivered across Bangladesh."}],["$","meta","12",{"name":"twitter:image","content":"http://127.0.0.1:3200/logo.png"}],["$","link","13",{"rel":"icon","href":"/logo.png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L14","15",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$a"}},"u":"$@16","b":"Vxlj22nqTeFLooYQWJnkf"}
+e:null
+16:true
+a:300
+a:C
+8:"$undefined"
+15:"$undefined"
+f:"$undefined"
