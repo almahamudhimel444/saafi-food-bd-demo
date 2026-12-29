@@ -1,0 +1,26 @@
+3:"$Sreact.fragment"
+4:"/saafi-food-bd-demo/_next/static/chunks/1b-5g0fpq3hv4.js"
+5:"/saafi-food-bd-demo/_next/static/chunks/0h221vvndtclp.js"
+6:I[39756,["$4","$5"],"default"]
+7:I[37457,["$4","$5"],"default"]
+c:I[97367,["$4","$5"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$4","$5"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$4","$5"],"$12"]
+14:I[27201,["$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"page content-page","children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"content-card","children":[["$","h1",null,{"className":"page-title","children":"আমাদের সম্পর্কে"}],["$","p",null,{"className":"updated","children":["সর্বশেষ হালনাগাদ",": ","২৯ ডিসেম্বর ২০২৬"]}],["$","div",null,{"className":"content-body","children":[["$","section","0",{"className":"content-block","children":[["$","h2",null,{"children":"সাফি ফুড বিডি কী?"}],["$","p",null,{"children":"সাফি ফুড বিডি একটি বাংলাদেশি অনলাইন ফুড শপ। আমাদের লক্ষ্য একটাই—ঘরের রান্নাঘরে খাঁটি খাবার পৌঁছে দেওয়া। মধু, ঘানি ভাঙা তেল, গাওয়া ঘি, খেজুর, বাদাম, মশলা আর আচার—প্রতিটি প্রোডাক্ট আমরা নিজে বেছে নিই এবং বিশ্বস্ত সূত্র থেকে সংগ্রহ করি।"}]]}],["$","section","1",{"className":"content-block","children":[["$","h2",null,{"children":"আমাদের প্রতিশ্রুতি"}],["$","p",null,{"children":"আমাদের নামের সঙ্গেই আছে প্রতিশ্রুতি—“Pure Promise, Unique Taste”। আমরা যা বিক্রি করি, তা নিজেরা ব্যবহার করি। প্রোডাক্টের মান নিয়ে কোনো সন্দেহ থাকলে আমরা সেটি বিক্রি করি না।"}]]}],["$","section","2",{"className":"content-block","children":[["$","h2",null,{"children":"কীভাবে কাজ করি"}],["$","p",null,{"children":"প্রতিটি অর্ডার আমরা হাতে নিয়ে প্যাক করি এবং সারা বাংলাদেশে কুরিয়ারে পাঠাই। অর্ডার নিশ্চিত হলে আপনি একটি অর্ডার নম্বর পাবেন, যা দিয়ে “অর্ডার ট্র্যাক” পেজে অবস্থা দেখতে পারবেন।"}]]}]]}]]}]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$a"}}]]
+2:[["children",{"s":"about","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":[]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#14110b"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"আমাদের সম্পর্কে | Saafi Food BD"}],["$","meta","1",{"name":"description","content":"Saafi Food BD — খাঁটি মধু, ঘানি ভাঙা তেল, গাওয়া ঘি, খেজুর, মশলা ও আচার। সারা বাংলাদেশে হোম ডেলিভারি। Pure honey, ghee, oil, dates and spices delivered across Bangladesh."}],["$","link","2",{"rel":"alternate","hrefLang":"bn","href":"http://127.0.0.1:3200/about/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"http://127.0.0.1:3200/en/about/"}],["$","meta","4",{"property":"og:title","content":"আমাদের সম্পর্কে | Saafi Food BD"}],["$","meta","5",{"property":"og:description","content":"Saafi Food BD — খাঁটি মধু, ঘানি ভাঙা তেল, গাওয়া ঘি, খেজুর, মশলা ও আচার। সারা বাংলাদেশে হোম ডেলিভারি। Pure honey, ghee, oil, dates and spices delivered across Bangladesh."}],["$","meta","6",{"property":"og:site_name","content":"Saafi Food BD"}],["$","meta","7",{"property":"og:image","content":"http://127.0.0.1:3200/logo.png"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"আমাদের সম্পর্কে | Saafi Food BD"}],["$","meta","11",{"name":"twitter:description","content":"Saafi Food BD — খাঁটি মধু, ঘানি ভাঙা তেল, গাওয়া ঘি, খেজুর, মশলা ও আচার। সারা বাংলাদেশে হোম ডেলিভারি। Pure honey, ghee, oil, dates and spices delivered across Bangladesh."}],["$","meta","12",{"name":"twitter:image","content":"http://127.0.0.1:3200/logo.png"}],["$","link","13",{"rel":"icon","href":"/logo.png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L14","15",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$a"}},"u":"$@16","b":"Vxlj22nqTeFLooYQWJnkf"}
+e:null
+16:true
+a:300
+a:C
+8:"$undefined"
+15:"$undefined"
+f:"$undefined"
